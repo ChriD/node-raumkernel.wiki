@@ -2,7 +2,7 @@
 The node.raumkernel and its managers have soem methods and data holders that are useful.
 Here is a list of the important one. Others may be looked up in the code       
 
- - raumkernel.deviceManager.getRaumfeldMediaServer(_) 
+ - raumkernel.deviceManager.getRaumfeldMediaServer() 
 	> returns the class/object of the raumfeld media server. Will return null if media server is not present.
 	With the return value you can call actions on the media server.
 	
@@ -19,4 +19,4 @@ Here is a list of the important one. Others may be looked up in the code
  -  raumkernel.zoneManager.zoneConfiguration
 	 > This as a variable which contains the current zone configuration as a JSON converted fron the raumfeld xml
 	 
- 
+ - And lots of methods on the mediaRenderer objects. Please look the up in the code!  

@@ -54,6 +54,13 @@ Following events are available. You may click on each event to get a dteailed de
 	> Will be triggered when the zone configuration changes. That means every time someone adds or removes a room to a zone or is creating a new zone this method will be called. The "_zonConfiguration" parameter is a JSON view of the raumfeld zone configuration xml. Please check the structure with a debugger
 	
  - rendererStateChanged(_mediaRenderer, _rendererState)
+	 > Anytime any state variable of a renderer is changed this method is beeing called
+	 The mediaRenderer parameter is the device where the state has changed and the _rendereState parameter contains the state object for the given renderer. In fact it would be better to use "rendererStateKeyValueChanged" event becuas there you know ehich keys have changed.
+	 
  - rendererStateKeyValueChanged(_mediaRenderer, _key, _oldValue, _newValue)
+ 	 > Anytime a state variable of a renderer is changed this event is beeing raised
+ 	 This method may be raised more than one and after this one the "rendererStateChanged" event will be called. Here you know which key has been changed and whats the new and old value. This is very usefull if you, for eg. want to trigger something on volume change. 
+ 	 The "_key" is a string wich may be any stat variable of the renderer device. So i can't list them all here. You may have a look at the rendererState object when it is filled or at the upnp specs for media renderer state variables for AVTransport and RenderingControl
+ 	 
 
 

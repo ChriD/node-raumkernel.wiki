@@ -17,6 +17,9 @@ mediaRendererRaumfeldVirtualRemoved",function(_deviceUdn, _name)
 mediaServerRemoved",                 function(_deviceUdn, _name)  
 mediaServerRaumfeldRemoved",         function(_deviceUdn, _name)  
 zoneConfigurationChanged",             function(_zoneConfiguration) 
+rendererStateChanged",               function(_mediaRenderer, _rendererState)             
+rendererStateKeyValueChanged",       function(_mediaRenderer, _key, _oldValue, _newValue) 
+
 
 Where is the data stored
 

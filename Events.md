@@ -1,8 +1,5 @@
 
-
-Events
--------------
-the node.raumkernel emits some events you can use to get information when the system changes states or a media renderer was found or is available for play. 
+The node.raumkernel emits some events you can use to get information when the system changes states or a media renderer was found or is available for play. 
 Following events are available. You may click on each event to get a dteailed description        
   
   

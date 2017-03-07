@@ -2,21 +2,21 @@
 The node.raumkernel and its managers have soem methods and data holders that are useful.
 Here is a list of the important one. Others may be looked up in the code       
 
- - raumkernel.deviceManager.getRaumfeldMediaServer() 
+ - raumkernel.managerDisposer.deviceManager.getRaumfeldMediaServer() 
 	> returns the class/object of the raumfeld media server. Will return null if media server is not present.
 	With the return value you can call actions on the media server.
 	
- - raumkernel.deviceManager.getVirtualMediaRenderer(_udnOrChildName)
+ - raumkernel.managerDisposer.deviceManager.getVirtualMediaRenderer(_udnOrChildName)
 	> Returns the class/object of a virtual raumfeld media renderer (a zone renderer). Will return null if the device is not found. The "udnOrChildName" parameter may be a udn of a zone, a room or even a room name.
 	The method will always return the zone renderer object wheer you can call actions e.g. play
 	
- - raumkernel.zoneManager.connectRoomToZone(_roomUdn, _zoneUdn)
+ - raumkernel.managerDisposer.zoneManager.connectRoomToZone(_roomUdn, _zoneUdn)
 	 > Can be used to connect a room to a zone. If the zoneUdn is empty a new zone will be created for the room
 	 
- - raumkernel.zoneManager.dropRoomFromZone(_roomUdn)
+ - raumkernel.managerDisposer.zoneManager.dropRoomFromZone(_roomUdn)
 	 > Is used to drop a room from a zone
 	 
- -  raumkernel.zoneManager.zoneConfiguration
+ -  raumkernel.managerDisposer.zoneManager.zoneConfiguration
 	 > This as a variable which contains the current zone configuration as a JSON converted fron the raumfeld xml
 	 
  - And lots of methods on the mediaRenderer objects. Please look the up in the code!  

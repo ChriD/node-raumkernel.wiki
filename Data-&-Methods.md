@@ -19,4 +19,7 @@ Here is a list of the important one. Others may be looked up in the code
  -  raumkernel.managerDisposer.zoneManager.zoneConfiguration
 	 > This as a variable which contains the current zone configuration as a JSON converted fron the raumfeld xml
 	 
+ - raumkernel.managerDisposer.mediaListManager.getMediaList(_listId, _objectId, _useListCache = true, _emitReady = true)
+	 > Is used to read a list from the content directory. The _listId should be a unique id for the list and the _objectId is the objekt key of the contentDirectory (eg. "0" for root list or "0/My Music" for the "My Music" list
+ 
  - And lots of methods on the mediaRenderer objects. Please look the up in the code!  

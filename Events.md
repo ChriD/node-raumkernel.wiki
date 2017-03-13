@@ -59,6 +59,16 @@ Following events are available. You may click on each event to get a dteailed de
  	 > Anytime a state variable of a renderer is changed this event is beeing raised
  	 This method may be raised more than one and after this one the "rendererStateChanged" event will be called. Here you know which key has been changed and whats the new and old value. This is very usefull if you, for eg. want to trigger something on volume change. 
  	 The "_key" is a string wich may be any stat variable of the renderer device. So i can't list them all here. You may have a look at the rendererState object when it is filled or at the upnp specs for media renderer state variables for AVTransport and RenderingControl
- 	 
+
+ - rendererMediaItemDataChanged(_mediaRenderer, _mediaItemData)
+ 	 > Will be raised whenever the current played media item is changing.   
+This may be if the user selects another track or whenever te track is changeing
+  
+ - mediaListReady(_listId, _listData)  
+ 	 > Will be raised whenever a media list has changed and its data is ready, except zone playlists. Zone playlists have its own event   
+
+ - mediaRendererPlaylistReady(_rendererUdn, _listData)  
+ 	 > Will be raisedwhenever the zone playlist/medialist has changed.   
+This may happen when chaging the sorder of the tracks or adding/deleting items.
 
 

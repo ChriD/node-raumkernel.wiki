@@ -64,8 +64,11 @@ Following events are available. You may click on each event to get a dteailed de
  	 > Will be raised whenever the current played media item is changing.   
 This may be if the user selects another track or whenever te track is changeing
   
- - mediaListReady(_listId, _listData)  
+ - mediaListDataReady(_listId, _listData)  
  	 > Will be raised whenever a media list has changed and its data is ready, except zone playlists. Zone playlists have its own event   
+
+ - mediaListDataPackageReady(_id, _listDataPkg, _pkgIdx, _pgkIdxEnd, pkgDataCount)  
+ 	 > Will be raised whenever a media list part has been read
 
  - mediaRendererPlaylistReady(_rendererUdn, _listData)  
  	 > Will be raisedwhenever the zone playlist/medialist has changed.   
